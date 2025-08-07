@@ -1,2 +1,2 @@
 # LogicaProgramacao
-faculdade
+Faculdade Segundo Semestre
